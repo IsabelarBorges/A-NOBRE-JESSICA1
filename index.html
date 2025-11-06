@@ -373,11 +373,27 @@
         }
 
         .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: #555;
-        }
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #555;
+    flex-wrap: wrap;
+    word-break: break-word;
+}
+
+.contact-item a {
+    color: #8b5a8e;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    word-break: break-all;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #a67ba8;
+    text-decoration: underline;
+}
 
         .footer {
             background: #f5f0f6;
@@ -764,10 +780,26 @@
                 <div class="contact-box">
                     <strong style="font-size: 1.2em; color: #8b5a8e;">Borges - Full-Stack Developer</strong>
                     <div class="contact-info">
-                        <div class="contact-item">📱 WhatsApp: <a href="https://wa.me/5531982157916" target="_blank" style="color: #8b5a8e; text-decoration: none; font-weight: bold;">(31) 98215-7916</a></div>
-                        <div class="contact-item">📧 E-mail: <a href="mailto:seuemail@exemplo.com" style="color: #8b5a8e; text-decoration: none; font-weight: bold;">seuemail@exemplo.com</a></div>
-                        <div class="contact-item">💼 LinkedIn: <a href="https://linkedin.com/in/seuperfil" target="_blank" style="color: #8b5a8e; text-decoration: none; font-weight: bold;">linkedin.com/in/seuperfil</a></div>
-                        <div class="contact-item">🌐 Portfólio: <a href="http://site-isabela-borges1.s3-website-sa-east-1.amazonaws.com" target="_blank" style="color: #8b5a8e; text-decoration: none; font-weight: bold;">Visualizar Portfólio</a></div>
+    <div class="contact-item">
+        📱 WhatsApp: 
+        <a href="https://wa.me/5531982157916" target="_blank">(31) 98215-7916</a>
+    </div>
+    
+    <div class="contact-item">
+        📧 E-mail: 
+        <a href="mailto:seuemail@exemplo.com">seuemail@exemplo.com</a>
+    </div>
+    
+    <div class="contact-item">
+        💼 LinkedIn: 
+        <a href="https://www.linkedin.com/in/isabela-borges-53559ab0/" target="_blank">Acessar Perfil</a>
+    </div>
+    
+    <div class="contact-item">
+        🌐 Portfólio: 
+        <a href="http://site-isabela-borges1.s3-website-sa-east-1.amazonaws.com/" target="_blank">Visualizar Portfólio</a>
+    </div>
+</div>
                     </div>
                 </div>
             </div>
@@ -793,5 +825,6 @@
 </body>
 
 </html>
+
 
 
